@@ -23,7 +23,7 @@ A PAL Commodore 64 emulator for Windows. Started in 2008 and resurrected in 2026
 2. To change the settings, rename `config.ini.template` to `config.ini` and edit it. Updating later never overwrites your `config.ini`.
 3. A game configuration is `gameconfig/<game file name without extension>.ini` (e.g. `gameconfig/Turrican.ini` for `Turrican.d64`); `gameconfig/template.ini` lists every option.
 
-Requires 64-bit Windows (Direct3D 12, or Direct3D 9).
+Requires 64-bit Windows. Direct3D 11 by default; Direct3D 12 and Direct3D 9 can be chosen, and without a usable graphics card Dream64 falls back to software rendering.
 
 ## Keys
 
