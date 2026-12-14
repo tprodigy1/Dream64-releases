@@ -19,11 +19,11 @@ A PAL Commodore 64 emulator for Windows. Started in 2008 and resurrected in 2026
 
 ## Install
 
-1. Download the zip from the [releases](../../releases), unzip it anywhere and run `Dream64.exe`. The C64 and 1541 ROMs are included.
+1. Download the zip from the [releases](../../releases) (`x64` for 64-bit Windows, `x86` for 32-bit), unzip it anywhere and run `Dream64.exe`. The C64 and 1541 ROMs are included.
 2. To change the settings, rename `config.ini.template` to `config.ini` and edit it. Updating later never overwrites your `config.ini`.
 3. A game configuration is `gameconfig/<game file name without extension>.ini` (e.g. `gameconfig/Turrican.ini` for `Turrican.d64`); `gameconfig/template.ini` lists every option.
 
-Requires 64-bit Windows. Direct3D 11 by default; Direct3D 12 and Direct3D 9 can be chosen, and without a usable graphics card Dream64 falls back to software rendering.
+Requires Windows, 64-bit (x64 package) or 32-bit (x86 package). Direct3D 11 by default; Direct3D 12 and Direct3D 9 can be chosen, and without a usable graphics card Dream64 falls back to software rendering.
 
 ## Keys
 
